@@ -1,12 +1,13 @@
 # BLACK-BOX PENETRATION TESTING REPORT
 
-**Client:** Mediroza General Hospital
-**Target:** medirozahospital.com
-**Assessment Type:** Black-Box Penetration Testing
-**Prepared By:** Muhammad Kamil
-**Assessment Date:** 26 November 2026
-**Classification:** CONFIDENTIAL
+> **Client:** Mediroza General Hospital
 
+> **Target:** `medirozahospital.com` (with written permission)
+
+> **Assessment Type:** `Black-Box Penetration Testing`
+> **Prepared By:** `Muhammad Kamil`
+> **Assessment Date:** `26 November 2026`
+> **Classification:** `CONFIDENTIAL`
 ---
 
 ## Table of Contents
