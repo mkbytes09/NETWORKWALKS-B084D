@@ -5,8 +5,11 @@
 > **Target:** `medirozahospital.com` (with written permission)
 
 > **Assessment Type:** `Black-Box Penetration Testing`
+
 > **Prepared By:** `Muhammad Kamil`
+
 > **Assessment Date:** `26 November 2026`
+
 > **Classification:** `CONFIDENTIAL`
 ---
 
